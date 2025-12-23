@@ -1,0 +1,15 @@
+<app-header
+  [class.-translate-y-full]="!scrollService.showMainHeader()"
+  class="fixed top-0 w-full z-50 transition-transform duration-300 ease-in-out"
+></app-header>
+
+<app-sub-header
+  [class.translate-y-[-4rem]]="!scrollService.showMainHeader()"
+  class="fixed top-16 w-full z-40 transition-transform duration-300 ease-in-out"
+></app-sub-header>
+
+<main class="min-h-screen pt-28 pb-20">
+  <router-outlet></router-outlet>
+</main>
+
+<app-footer></app-footer>

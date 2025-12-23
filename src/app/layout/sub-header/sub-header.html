@@ -1,0 +1,13 @@
+<div
+  class="w-full bg-white/50 backdrop-blur-sm border-b border-white/20 h-10 flex items-center px-6 transition-all duration-300"
+>
+  <div class="flex items-center gap-2 text-xs font-bold font-mono tracking-widest uppercase">
+    <span
+      class="text-purple-900/60 cursor-pointer hover:text-purple-900 transition-colors"
+      (click)="scrollToTop()"
+      >HOME</span
+    >
+    <span class="text-pink-500">///</span>
+    <span class="text-purple-900">{{ scrollService.activeSection() }}</span>
+  </div>
+</div>

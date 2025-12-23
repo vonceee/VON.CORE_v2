@@ -1,0 +1,73 @@
+<div class="home-container">
+  <!-- Hero Section -->
+  <section
+    id="hero"
+    class="min-h-screen flex items-center justify-center bg-gray-50 border-b border-gray-200"
+    (sectionInView)="onSectionChange('Hero')"
+  >
+    <div class="text-center">
+      <h1
+        class="text-6xl font-black mb-4 bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-pink-600"
+      >
+        VON.CORE
+      </h1>
+      <p class="text-xl text-gray-600">Building Digital Experiences.</p>
+    </div>
+  </section>
+
+  <!-- Introduction Section -->
+  <section
+    id="introduction"
+    class="min-h-screen flex items-center justify-center bg-white border-b border-gray-200"
+    (sectionInView)="onSectionChange('Introduction')"
+  >
+    <div class="max-w-4xl px-6">
+      <h2 class="text-4xl font-bold mb-8 text-purple-900">Introduction</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        I am a passionate developer focusing on creating intuitive and dynamic web applications. My
+        goal is to bridge the gap between complex logic and beautiful design.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section
+    id="services"
+    class="min-h-screen flex items-center justify-center bg-gray-50 border-b border-gray-200"
+    (sectionInView)="onSectionChange('Services')"
+  >
+    <div class="max-w-6xl px-6 w-full">
+      <h2 class="text-4xl font-bold mb-12 text-center text-purple-900">Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+          <h3 class="text-xl font-bold mb-4 text-pink-600">Web Development</h3>
+          <p class="text-gray-600">Custom tailored websites built with modern frameworks.</p>
+        </div>
+        <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+          <h3 class="text-xl font-bold mb-4 text-pink-600">UI/UX Design</h3>
+          <p class="text-gray-600">Creating intuitive and visually stunning user interfaces.</p>
+        </div>
+        <div class="p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+          <h3 class="text-xl font-bold mb-4 text-pink-600">Consulting</h3>
+          <p class="text-gray-600">Technical advice to help you scale your business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section
+    id="contact"
+    class="min-h-screen flex items-center justify-center bg-white"
+    (sectionInView)="onSectionChange('Contact')"
+  >
+    <div class="text-center">
+      <h2 class="text-4xl font-bold mb-8 text-purple-900">Get In Touch</h2>
+      <button
+        class="px-8 py-3 bg-purple-900 text-white rounded-full font-bold hover:bg-purple-800 transition-colors"
+      >
+        Contact Me
+      </button>
+    </div>
+  </section>
+</div>

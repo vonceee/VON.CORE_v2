@@ -1,0 +1,65 @@
+<header
+  class="w-full h-16 fixed top-0 z-50 flex justify-between items-center px-6 transition-all duration-300 bg-white/30 backdrop-blur-md border-b border-white/40 shadow-sm"
+>
+  <div class="flex items-center gap-2 cursor-pointer" routerLink="/">
+    <span> VON.CORE </span>
+  </div>
+
+  <nav class="absolute left-1/2 transform -translate-x-1/2">
+    <a
+      routerLink="/about"
+      routerLinkActive="bg-white/80 text-pink-500 shadow-md"
+      class="px-6 py-1.5 rounded-full text-xs font-bold tracking-widest text-purple-900 transition-all hover:bg-white/60 hover:text-pink-600 hover:scale-105 border border-transparent hover:border-white/50"
+    >
+      ABOUT
+    </a>
+  </nav>
+
+  <div class="relative">
+    <button
+      (click)="toggleLangMenu()"
+      class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/40 border border-white/60 hover:bg-white/70 transition-all text-xs font-bold text-purple-900"
+    >
+      <span>{{ currentLang }}</span>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="14"
+        height="14"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="text-pink-500"
+      >
+        <circle cx="12" cy="12" r="10" />
+        <line x1="2" x2="22" y1="12" y2="12" />
+        <path
+          d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+        />
+      </svg>
+    </button>
+
+    <div
+      *ngIf="isLangMenuOpen"
+      class="absolute right-0 top-full mt-2 w-24 bg-white/80 backdrop-blur-xl border border-white rounded-xl shadow-xl overflow-hidden flex flex-col py-1 animate-in fade-in slide-in-from-top-2 duration-200"
+    >
+      @for (lang of languages; track lang.code) {
+      <button
+        (click)="setLang(lang.code)"
+        class="px-4 py-2 text-xs font-bold text-left hover:bg-pink-50 hover:text-pink-600 transition-colors flex justify-between group"
+      >
+        <span>{{ lang.code }}</span>
+        <span *ngIf="currentLang === lang.code" class="text-pink-500">•</span>
+      </button>
+      }
+    </div>
+
+    <div
+      *ngIf="isLangMenuOpen"
+      (click)="isLangMenuOpen = false"
+      class="fixed inset-0 z-[-1] cursor-default"
+    ></div>
+  </div>
+</header>
